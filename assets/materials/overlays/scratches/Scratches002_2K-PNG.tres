@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="acg_45qhnf6t"]
+
+[ext_resource type="Texture2D" uid="uid://acg_5y8tvzbj" id="Color" path="./Scratches002_2K-PNG_Color.png"]
+[ext_resource type="Texture2D" uid="uid://acg_jv32hlfb" id="NormalGL" path="./Scratches002_2K-PNG_NormalGL.png"]
+[resource]
+albedo_texture = ExtResource("Color")
+normal_texture = ExtResource("NormalGL")
+normal_enabled = true

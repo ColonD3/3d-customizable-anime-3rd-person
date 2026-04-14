@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runway Atelier</title>
+    <meta
+      name="description"
+      content="A browser 3D character studio and light game where you customize a stylized female avatar and send her onto the runway."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="viewport" class="viewport" aria-label="3D character studio viewport"></div>
+
+      <aside class="studio-panel">
+        <section class="control-card">
+          <div class="section-head">
+            <h2>Clothes</h2>
+            <span>Character Loadout</span>
+          </div>
+          <label class="toggle-line">
+            <input id="showCoreOutfit" type="checkbox" checked />
+            <span>Show core outfit set</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showShirt" type="checkbox" checked />
+            <span>Shirt</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showJacket" type="checkbox" checked />
+            <span>Jacket</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showJacketAddons" type="checkbox" checked />
+            <span>Jacket add-ons</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showBottom" type="checkbox" checked />
+            <span>Bottom</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showHat" type="checkbox" checked />
+            <span>Headwear</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showShoes" type="checkbox" checked />
+            <span>Shoes</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showBra" type="checkbox" checked />
+            <span>Show bra</span>
+          </label>
+          <label class="toggle-line">
+            <input id="showUnderwear" type="checkbox" checked />
+            <span>Show underwear</span>
+          </label>
+          <p id="status" class="status-text">
+            Move: WASD / Arrows. Sprint: Shift. Rotate camera with mouse drag.
+          </p>
+        </section>
+      </aside>
+
+      <div id="loading" class="loading-card">Loading studio...</div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
